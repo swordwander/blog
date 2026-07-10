@@ -1,0 +1,83 @@
+# NexT Theme Configuration
+# 中文配置覆盖
+
+# 菜单
+menu:
+  home: / || fa fa-home
+  archives: /archives/ || fa fa-archive
+  tags: /tags/ || fa fa-tags
+  categories: /categories/ || fa fa-th
+  about: /about/ || fa fa-user
+
+# 头像
+avatar:
+  url: # 可选: 你的头像图片URL
+  rounded: true
+  opacity: 1
+
+# 社交链接
+social:
+  GitHub: https://github.com/wander || fab fa-github
+  # Twitter: https://twitter.com/yourname || fab fa-twitter
+
+# 站点建立时间
+since: 2026
+
+# 页脚
+footer:
+  icon:
+    animated: true
+    name: fa fa-heartbeat
+    color: "#ff0000"
+
+# 代码高亮主题
+codeblock:
+  theme:
+    light: github
+    dark: a11y-dark
+  copy_button:
+    enable: true
+
+# 中文字体优化
+font:
+  enable: true
+  host: https://fonts.googleapis.com
+  title:
+    external: true
+    family: Noto Serif SC
+    size: 22px
+  headings:
+    external: true
+    family: Noto Sans SC
+  posts:
+    external: true
+    family: Noto Sans SC
+  codes:
+    external: true
+    family: Source Code Pro
+
+# 打赏
+# reward:
+#   enable: true
+#   comment: 赞赏一杯咖啡
+#   methods:
+#     - name: 微信支付
+#       path: /images/wechatpay.jpg
+
+# 阅读更多按钮
+read_more_btn: true
+
+# 文章字数统计（需要安装 hexo-word-counter）
+symbols_count_time:
+  symbols: true
+  time: true
+  total_symbols: true
+  total_time: true
+
+# 本地搜索（需要安装 hexo-generator-searchdb）
+search:
+  enable: true
+  path: search.xml
+  field: post
+  format: html
+  limit: 10000
